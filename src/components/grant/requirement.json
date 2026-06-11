@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_grant_requirements",
+  "info": {
+    "displayName": "Requirement"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "details": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "grant_opportunities",
+  "info": {
+    "singularName": "grant-opportunity",
+    "pluralName": "grant-opportunities",
+    "displayName": "Grant Opportunity"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "source_url": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "external_id": {
+      "type": "string"
+    }
+  }
+}

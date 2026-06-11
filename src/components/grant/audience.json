@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_grant_audiences",
+  "info": {
+    "displayName": "Audience"
+  },
+  "options": {},
+  "attributes": {
+    "audience_type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "individual",
+        "organisation",
+        "startup",
+        "ngo",
+        "research_body"
+      ]
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

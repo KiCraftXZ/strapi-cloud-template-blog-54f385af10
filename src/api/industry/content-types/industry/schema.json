@@ -16,6 +16,12 @@
       "maxLength": 100,
       "required": true,
       "unique": true
+    },
+    "grant_opportunities": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::grant-opportunity.grant-opportunity",
+      "mappedBy": "industries"
     }
   }
 }

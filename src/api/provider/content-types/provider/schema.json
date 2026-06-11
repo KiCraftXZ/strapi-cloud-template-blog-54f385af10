@@ -30,6 +30,12 @@
     "external_provider_id": {
       "type": "string",
       "required": false
+    },
+    "grant_opportunities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::grant-opportunity.grant-opportunity",
+      "mappedBy": "provider"
     }
   }
 }
